@@ -1,3 +1,6 @@
+https://www.japandict.com
+
+
 https://dl.ndl.go.jp
 
 
