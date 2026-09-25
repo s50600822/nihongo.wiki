@@ -1,4 +1,4 @@
-#The Continuative Form (連用形 - Ren'yōkei)
+# The Continuative Form (連用形 - Ren'yōkei)
 
 This lesson explores the versatile **連用形 (*ren'yōkei*)**, often translated as the **continuative form** or **conjunctive form**. We use the classical idiom **天高く馬肥ゆる秋** (*ten takaku uma koyuru aki*) as our foundation to explore how this form bridges clauses, builds compounds, and transforms vocabulary in both Classical and Modern Japanese.
 
