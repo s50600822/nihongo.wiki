@@ -2,11 +2,10 @@
 
 
 
----
 
 ## 01 Project Opening & Intentions — 00:00:25 - 00:01:39
 
-こんにちは、くまです。と、今日はこの裏山を、と、買っていこうと思います。えっと、ここ絡んと、えと、家の中、風悪くなったら結構カビだらけになっちゃうんで。今日は気買ってと、つるとかも全部綺麗に山して、いこうと思います。
+こんにちは、くまです。と、今日はこの裏山を、と、刈っていこうと思います。えっと、ここ絡んと、えと、家の中、風悪くなったら結構カビだらけになっちゃうんで。今日は気買ってと、つるとかも全部綺麗に山して、いこうと思います。
 
 *Konnichiwa, Kuma desu. To, kyou wa kono urayama wo, to, katte ikou to omoimasu. Etto, koko karan to, eto, ie no naka, kaze waruku nattara kekkou kabi darake ni nacchau nde. Kyou wa ki katte to, tsuru to ka mo zenbu kirei ni yama shite, ikou to omoimasu.*
 
